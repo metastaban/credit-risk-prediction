@@ -43,7 +43,7 @@ The dataset is not included in this repository. Download it from Kaggle and plac
 - [x] Decision Tree
 - [x] Random Forest
 - [x] XGBoost
-- [ ] Class Imbalance and Resampling
+- [x] Class Imbalance and Resampling
 - [ ] Hyperparameter Optimization
 - [ ] Model Comparison and Selection
 - [ ] Classification Threshold Optimization
