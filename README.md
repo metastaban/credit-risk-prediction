@@ -42,7 +42,7 @@ The dataset is not included in this repository. Download it from Kaggle and plac
 - [x] K-Nearest Neighbors
 - [x] Decision Tree
 - [x] Random Forest
-- [ ] XGBoost
+- [x] XGBoost
 - [ ] Class Imbalance and Resampling
 - [ ] Hyperparameter Optimization
 - [ ] Model Comparison and Selection
