@@ -41,7 +41,7 @@ The dataset is not included in this repository. Download it from Kaggle and plac
 - [x] Cross-Validation and Evaluation Metrics
 - [x] K-Nearest Neighbors
 - [x] Decision Tree
-- [ ] Random Forest
+- [x] Random Forest
 - [ ] XGBoost
 - [ ] Class Imbalance and Resampling
 - [ ] Hyperparameter Optimization
